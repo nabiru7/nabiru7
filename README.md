@@ -23,6 +23,7 @@ game    : Godot · GDScript
 network : Cisco Fundamentals (in progress)
 
 [links]
+web     : [https://nabiru-portfolio-web.vercel.app/](https://nabiru-portfolio-web.vercel.app/)
 github  : [https://github.com/nabiru7](https://github.com/nabiru7)
 linkedin: [https://linkedin.com/in/iurie-nabiil](https://linkedin.com/in/iurie-nabiil)
 ig      : [https://instagram.com/iurnbl](https://instagram.com/iurnbl)
