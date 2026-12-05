@@ -1,18 +1,12 @@
 # 안녕하세요! 👋
 
-I'm **Nabiru**, a frontend developer with a Software Engineering background,
-now studying **Computer Engineering**.
+Hello, there! I'm a frontend developer with a Software Engineering background.
+I like building clean interfaces with React and Vite, working with REST APIs,
+and occasionally making small games in Godot. Right now I'm studying
+Computer Engineering and learning the basics of networking, starting with
+Cisco fundamentals. I'm still figuring out where I fit best, so I try to
+learn something new every day.
 
-I build interfaces with React + Vite and integrate REST APIs.
-I also dabble in game dev with Godot (co-built **Lost in Fear**, a pixel-art story game).
-
-### 🌱 Currently
-- 🎓 Studying Computer Engineering
-- 🔭 Learning networking (Cisco fundamentals)
-
-### 🛠️ Toolkit
-**Frontend:** React · Vite · JavaScript · HTML/CSS · Bootstrap · Tailwind  
-**Other:** SQL · Python (basics) · Godot/GDScript
-
-### 🔗 Links
-🌍 [Portfolio](https://nabiru-portfolio-web.vercel.app/) · 💼 [LinkedIn](https://linkedin.com/in/iurie-nabiil) · 📸 [Instagram](https://www.instagram.com/iurnbl)
+🌍 **Website:** [nabiru-portfolio-web.vercel.app](https://nabiru-portfolio-web.vercel.app/)  
+💼 **LinkedIn:** [linkedin.com/in/iurie-nabiil](https://linkedin.com/in/iurie-nabiil)  
+📬 **Contact:** -
