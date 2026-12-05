@@ -1,29 +1,18 @@
-```yml
-┌─ nabiru7@desktop ───────────────────────────────────────────────────┐
-│  os      : Linux Mint (GNOME) · Windows 11                          │
-│  role    : Frontend Developer & Game Dev Hobbyist                   │
-│  study   : Computer Engineering @ UPI                               │
-│  status  : Learning Networking (Cisco Fundamentals)                 │
-└─────────────────────────────────────────────────────────────────────┘
+# 안녕하세요! 👋
 
-$ cat ~/profile.md
+I'm **Nabiru**, a frontend developer with a Software Engineering background,
+now studying **Computer Engineering**.
 
-Frontend developer with a Software Engineering background — focused on 
-building clean interfaces with React + Vite, integrating REST APIs, 
-and currently diving into computer networking.
+I build interfaces with React + Vite and integrate REST APIs.
+I also dabble in game dev with Godot (co-built **Lost in Fear**, a pixel-art story game).
 
-Previously built frontend systems during a 4-month industry internship 
-and a Teaching Factory client project, and co-developed "Lost in Fear" 
-(a pixel-art story game in Godot).
+### 🌱 Currently
+- 🎓 Studying Computer Engineering
+- 🔭 Learning networking (Cisco fundamentals)
 
-[stack]
-web     : React · Vite · JS · Tailwind · Bootstrap
-api/db  : REST API · SQL · Python (basics)
-game    : Godot · GDScript
-network : Cisco Fundamentals (in progress)
+### 🛠️ Toolkit
+**Frontend:** React · Vite · JavaScript · HTML/CSS · Bootstrap · Tailwind  
+**Other:** SQL · Python (basics) · Godot/GDScript
 
-[links]
-web     : [https://nabiru-portfolio-web.vercel.app/]
-github  : [https://github.com/nabiru7]
-linkedin: [https://linkedin.com/in/iurie-nabiil]
-ig      : [https://instagram.com/iurnbl]
+### 🔗 Links
+🌍 [Portfolio](https://nabiru-portfolio-web.vercel.app/) · 💼 [LinkedIn](https://linkedin.com/in/iurie-nabiil) · 📸 [Instagram](https://www.instagram.com/iurnbl)
